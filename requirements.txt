@@ -1,0 +1,81 @@
+# Requirements for Physics-Informed Machine Learning (PINNs & DeepONets)
+# Updated: 2026-01-21
+# Python 3.9+ recommended
+
+# =============================================================================
+# Core Deep Learning Frameworks
+# =============================================================================
+
+# PyTorch - Required for PINNs notebooks
+# For CPU-only: pip install torch==2.9.1
+# For CUDA 12.1: pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu121
+# For CUDA 11.8: pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu118
+torch>=2.9.0,<3.0.0
+
+# JAX - Required for DeepONets notebooks
+# For CPU-only (default):
+jax>=0.9.0,<0.10.0
+jaxlib>=0.9.0,<0.10.0
+# For GPU (NVIDIA): pip install jax[cuda12_pip]==0.9.0 -f https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
+# For TPU: pip install jax[tpu]==0.9.0 -f https://storage.googleapis.com/jax-releases/libtpu_releases.html
+
+# =============================================================================
+# Scientific Computing
+# =============================================================================
+
+# NumPy - Core numerical computing
+# Using 2.3.x for compatibility with both PyTorch and JAX
+# Alternative: numpy>=1.26.0,<2.0.0 for maximum stability
+numpy>=2.3.0,<2.5.0
+
+# SciPy - Used for scipy.io (MATLAB file loading) and scipy.interpolate
+scipy>=1.17.0,<2.0.0
+
+# =============================================================================
+# Machine Learning Utilities
+# =============================================================================
+
+# scikit-learn - Used for train_test_split
+scikit-learn>=1.8.0,<2.0.0
+
+# =============================================================================
+# Design of Experiments / Sampling
+# =============================================================================
+
+# pyDOE3 - Latin Hypercube Sampling (LHS)
+# Replaces unmaintained pyDOE package
+# Drop-in replacement with same API
+pyDOE3>=1.6.2
+
+# =============================================================================
+# Visualization
+# =============================================================================
+
+# Matplotlib - Plotting and visualization
+matplotlib>=3.10.0,<4.0.0
+
+# =============================================================================
+# Progress Bars
+# =============================================================================
+
+# tqdm - Progress bars for training loops
+tqdm>=4.67.0,<5.0.0
+
+# =============================================================================
+# Jupyter Support (for running notebooks)
+# =============================================================================
+
+# Jupyter - Required to run .ipynb notebooks
+jupyter>=1.0.0
+ipykernel>=6.29.0
+notebook>=7.0.0
+
+# =============================================================================
+# Additional Recommendations
+# =============================================================================
+
+# nbformat - For programmatic notebook manipulation (optional)
+# nbformat>=5.9.0
+
+# ipywidgets - For interactive widgets in notebooks (optional)
+# ipywidgets>=8.1.0

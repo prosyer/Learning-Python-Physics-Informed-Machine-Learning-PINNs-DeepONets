@@ -1,0 +1,25 @@
+# Requirements for DeepONets (JAX-only)
+# Minimal installation for users only interested in Deep Operator Networks
+# Updated: 2026-01-21
+
+# Core Deep Learning Framework
+jax>=0.9.0,<0.10.0
+jaxlib>=0.9.0,<0.10.0
+
+# Scientific Computing
+numpy>=2.3.0,<2.5.0
+scipy>=1.17.0,<2.0.0
+
+# Visualization
+matplotlib>=3.10.0,<4.0.0
+
+# Progress Bars
+tqdm>=4.67.0,<5.0.0
+
+# Jupyter Support
+jupyter>=1.0.0
+ipykernel>=6.29.0
+notebook>=7.0.0
+
+# Note: DeepONets notebooks use torch.utils.data
+# If you encounter import errors, install: pip install torch
